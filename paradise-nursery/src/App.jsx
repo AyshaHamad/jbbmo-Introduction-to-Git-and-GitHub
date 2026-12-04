@@ -33,9 +33,7 @@ export default function App() {
       <aside className="cart-panel" onClick={(e) => e.stopPropagation()} aria-label="Shopping cart">
         <div className="cart-header"><div><p className="eyebrow">YOUR GREEN PICKS</p><h2>Shopping bag ({itemCount})</h2></div><button className="close-cart" onClick={() => setCartOpen(false)} aria-label="Close cart">×</button></div>
         {cartItems.length === 0 ? <div className="cart-empty"><span>✿</span><h3>Your bag is waiting to bloom.</h3><p>Add a plant you love and it will appear here.</p><button className="primary-button" onClick={() => setCartOpen(false)}>Explore plants</button></div> : <>
-          <div className="cart-items">{cartItems.map((item) => <CartItem key={item.id} item={item} onRemove={(id) => dispatch(removeItem(id))} onQuantityChange={(id, quantity) => dispatch(updateQuantity({ id, quantity }))} />)}</div>
-          <div className="cart-summary"><div><span>Subtotal</span><strong>SAR {subtotal.toFixed(2)}</strong></div><p>Shipping and taxes calculated at checkout.</p><button className="checkout-button" onClick={() => window.alert('Thank you! Checkout is a demo for this project.')}>Continue to checkout</button><button className="continue-button" onClick={() => setCartOpen(false)}>Continue shopping</button></div>
-        </>}
+          <CartItem onContinueShopping={()=>{setCartOpen(false);window.location.hash="shop";}} /></>}
       </aside>
     </div>}
   </div>;
