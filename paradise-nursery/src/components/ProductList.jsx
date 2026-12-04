@@ -6,7 +6,7 @@ export const products = [
   { id: 3, name: 'Golden Pothos', category: 'Trailing plants', price: 45, description: 'Beautiful cascading vines for shelves.', image: 'https://images.unsplash.com/photo-1600411832986-5a447a9e6f3b?auto=format&fit=crop&w=800&q=85' },
   { id: 4, name: 'Rubber Plant', category: 'Statement plants', price: 79, description: 'Glossy deep-green leaves with presence.', image: 'https://images.unsplash.com/photo-1632207691143-643e2e2a6e4a?auto=format&fit=crop&w=800&q=85' },
   { id: 5, name: 'Peace Lily', category: 'Easy care', price: 69, description: 'Elegant foliage and graceful white blooms.', image: 'https://images.unsplash.com/photo-1597055181300-e3633a917d4b?auto=format&fit=crop&w=800&q=85' },
-  { id: 6, name: 'String of Hearts', category: 'Trailing plants', price: 55, description: 'Delicate heart-shaped leaves on trailing stems.', image: 'https://images.unsplash.com/photo-ом?auto=format&fit=crop&w=800&q=85' }
+  { id: 6, name: 'String of Hearts', category: 'Trailing plants', price: 55, description: 'Delicate heart-shaped leaves on trailing stems.', image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=85' }
 ];
 
 export default function ProductList({ onAddToCart, cartItems = [] }) {
