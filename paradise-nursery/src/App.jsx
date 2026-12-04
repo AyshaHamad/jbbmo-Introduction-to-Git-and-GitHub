@@ -20,7 +20,7 @@ export default function App() {
     </header>
     <main>
       <section className="hero" id="home">
-        <div className="hero-content"><p className="eyebrow">BRING THE OUTSIDE IN</p><h1>Make room for<br /><em>something green.</em></h1><p>Thoughtful plants for happier homes. Find the perfect green companion for your space.</p><a className="primary-button" href="#shop">Shop the collection <span>→</span></a><div className="hero-note">A greener home starts here.</div></div>
+        <div className="hero-content"><p className="eyebrow">BRING THE OUTSIDE IN</p><h1>Make room for<br /><em>something green.</em></h1><p>Thoughtful plants for happier homes. Find the perfect green companion for your space.</p><a className="primary-button" href="#shop">Get Started <span>→</span></a><div className="hero-note">A greener home starts here.</div></div>
         <div className="hero-photo" role="img" aria-label="Lush indoor plants in a bright living room"><div className="photo-caption">LIVE WELL. GROW WELL.</div></div>
       </section>
       <div className="benefits"><span>✳ Carefully selected plants</span><span>✳ Easy-care favourites</span><span>✳ Green living made simple</span></div>
