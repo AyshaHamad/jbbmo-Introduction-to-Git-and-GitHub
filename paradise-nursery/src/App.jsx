@@ -1,6 +1,6 @@
 import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { addItem, removeItem, updateQuantity } from './store/CartSlice.js';
+import { addItem, removeItem, updateQuantity } from './store/CartSlice.jsx';
 import AboutUs from './components/AboutUs.jsx';
 import ProductList, { products } from './components/ProductList.jsx';
 import CartItem from './components/CartItem.jsx';
